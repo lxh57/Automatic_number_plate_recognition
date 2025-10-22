@@ -1,0 +1,5 @@
+__pycache__/
+.idea/
+.venv/
+out.mp4
+sample.mp4
